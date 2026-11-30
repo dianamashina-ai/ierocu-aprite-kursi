@@ -54,7 +54,7 @@ export async function SiteFooter() {
             {/* eslint-disable-next-line @next/next/no-img-element -- vektora logotips */}
             <img
               src="/logo-lpsc-2026.svg"
-              alt="Ieroču atļauja — sadarbībā ar LPSC"
+              alt="Ieroču atļauja — LPSC mācību kurss"
               width={235}
               height={40}
               className="h-10 w-auto"

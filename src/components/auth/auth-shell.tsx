@@ -12,7 +12,7 @@ export function AuthShell({ title, lead, error, children }: { title: string; lea
         <div className="flex items-center justify-between gap-4">
           <Link href="/" aria-label="Ieroču atļauja — uz sākumu">
             {/* eslint-disable-next-line @next/next/no-img-element -- vektora logotips */}
-            <img src="/logo-lpsc-2026.svg" alt="Ieroču atļauja — sadarbībā ar LPSC" width={235} height={40} className="h-9 w-auto sm:h-11" />
+            <img src="/logo-lpsc-2026.svg" alt="Ieroču atļauja — LPSC mācību kurss" width={235} height={40} className="h-9 w-auto sm:h-11" />
           </Link>
           <Link href="/" className="inline-flex min-h-11 items-center gap-1.5 rounded-lg px-2 text-sm text-muted hover:bg-accent-soft hover:text-ink">
             <ArrowLeft aria-hidden="true" className="size-4" />
