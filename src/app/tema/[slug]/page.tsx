@@ -236,13 +236,18 @@ export default async function TopicPage({
 
           {tab === "questions" && (
             <section aria-label={t("questionsHeading")} className="mt-6">
-              <ol className="divide-y divide-line">
-                {questions.map((q) => (
-                  <li key={q.id} className="py-5">
-                    <QuestionCard q={q} allowed={allowed} />
-                  </li>
-                ))}
-              </ol>
+              {allowed ? (
+                <ol className="divide-y divide-line">
+                  {questions.map((q) => (
+                    <li key={q.id} className="py-5">
+                      <QuestionCard q={q} allowed />
+                    </li>
+                  ))}
+                </ol>
+              ) : (
+                // bez piekļuves maksas moduļa jautājumi netiek rādīti vispār
+                <Paywall title={`${questions.length} jautājumi par šo tēmu — pilnajā kursā`} />
+              )}
             </section>
           )}
 

@@ -9,8 +9,14 @@ test("viesis: 1. modulis prasa reģistrāciju, pārējie slēgti", async ({ page
   await page.goto("/tema/5-3/trenins");
   await expect(page.getByRole("heading", { name: "Šī daļa pieejama ar pilnu piekļuvi" })).toBeVisible();
   await expect(page.locator("fieldset")).toHaveCount(0);
+  // maksas moduļa jautājums viesim netiek rādīts — pāradresē uz moduļa lapu
   await page.goto("/jautajums/176");
-  await expect(page.getByRole("heading", { name: /Atbilde un skaidrojums pieejami/ })).toBeVisible();
+  await expect(page).toHaveURL(/\/modulis\/M5$/);
+  await expect(page.locator("fieldset")).toHaveCount(0);
+  // tēmas cilnē «Jautājumi» — nav neviena jautājuma teksta
+  await page.goto("/tema/5-3?cilne=jautajumi");
+  await expect(page.getByRole("heading", { name: /jautājumi par šo tēmu — pilnajā kursā/ })).toBeVisible();
+  await expect(page.locator("main section ol.divide-y")).toHaveCount(0);
   await page.goto("/eksamens");
   await expect(page.getByRole("link", { name: "Iegādāties pilnu kursu" })).toBeVisible();
 });

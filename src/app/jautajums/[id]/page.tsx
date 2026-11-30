@@ -1,13 +1,12 @@
 import { randomUUID } from "node:crypto";
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
 import { getTranslations } from "next-intl/server";
 import { getPracticeQuestion, getTopicMeta, topicSlug } from "@/lib/content/queries";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { Practice } from "@/components/practice/practice";
 import { getCurrentUser } from "@/lib/auth/session";
 import { canAccessModule, moduleOfTopic, requireSignUpForFreeModule } from "@/lib/billing/access";
-import { Paywall } from "@/components/billing/paywall";
 
 export const dynamic = "force-dynamic";
 
@@ -27,6 +26,8 @@ export default async function QuestionPage({ params }: { params: Promise<{ id: s
   const user = await getCurrentUser();
   requireSignUpForFreeModule(user?.id, moduleOfTopic(q.topicId), `/jautajums/${q.id}`);
   const allowed = await canAccessModule(user?.id, moduleOfTopic(q.topicId));
+  // Maksas moduļu jautājumi viesim un bezmaksas lietotājam netiek rādīti — uz moduļa lapu (tur aicinājums iegādāties)
+  if (!allowed) redirect(`/modulis/${moduleOfTopic(q.topicId)}`);
 
   return (
     <div className="page-white mx-auto max-w-6xl px-4 py-6 sm:px-6 sm:py-10">
@@ -41,15 +42,7 @@ export default async function QuestionPage({ params }: { params: Promise<{ id: s
         {tc("question", { id: q.id })} · {tc("pdfPage", { page: q.sourcePage })}
       </p>
       <div className="mt-3">
-        {allowed ? (
-          <Practice signedIn={Boolean(user)} questions={[q]} seed={randomUUID()} topicHref={topicHref} shuffleQuestions={false} />
-        ) : (
-          <div className="space-y-5">
-            <h1 className="sr-only">{tc("question", { id: q.id })}</h1>
-            <p className="rounded-2xl border border-line bg-white p-5 text-lg font-semibold leading-snug" lang="lv">{q.text}</p>
-            <Paywall title="Atbilde un skaidrojums pieejami ar pilnu piekļuvi" />
-          </div>
-        )}
+        <Practice signedIn={Boolean(user)} questions={[q]} seed={randomUUID()} topicHref={topicHref} shuffleQuestions={false} />
       </div>
       <p className="mt-6 text-sm text-muted">{tp("officialText")}</p>
       {q.id > 1 || q.id < 515 ? (
