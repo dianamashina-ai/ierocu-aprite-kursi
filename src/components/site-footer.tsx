@@ -53,7 +53,7 @@ export async function SiteFooter() {
           <Link href="/" aria-label="Ieroču atļauja — uz sākumu" className="inline-block">
             {/* eslint-disable-next-line @next/next/no-img-element -- vektora logotips */}
             <img
-              src="/logo-lpsc-2026.svg"
+              src="/logo-macibu-kurss.svg"
               alt="Ieroču atļauja — LPSC mācību kurss"
               width={235}
               height={40}
