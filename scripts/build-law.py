@@ -4,7 +4,7 @@ Saliek content/law/*.md no lejupielādētām likumi.lv lapām (skat. content/law
 
   python3 -I scripts/build-law.py <dir-ar-html> <lejupielādes datums YYYY-MM-DD>
 
-Gaida failus: ial-2026-10-21.html, ial-2026-12-01.html, ial-2030-01-01.html, kl.html
+Gaida failus: ial-2026-12-01.html (spēkā esošā), ial-2030-01-01.html, kl.html, MK noteikumu lapas
 Oficiālais teksts netiek mainīts. Mūsu piezīmes ir atzīmētas ar «⏳ [platformas piezīme]».
 """
 import importlib.util
@@ -52,10 +52,10 @@ def write(name, text):
 
 
 # ── Ieroču aprites likums ─────────────────────────────────────
-cur_page = read("ial-2026-10-21.html")
+CUR_LABEL = "01.12.2026."  # spēkā esošās redakcijas sākums
+cur_page = read("ial-2026-12-01.html")
 cur = law.articles(cur_page)
 futures = [
-    ("2026-12-01", "01.12.2026.", law.articles(read("ial-2026-12-01.html"))),
     ("2030-01-01", "01.01.2030.", law.articles(read("ial-2030-01-01.html"))),
 ]
 cur_by = {key(a): a for a in cur if a["kind"] == "article"}
@@ -73,7 +73,7 @@ for iso, label, items in futures:
         "",
         f"- **Avots:** {IAL_URL}/redakcijas-datums/{iso.replace('-', '/')}",
         f"- **Lejupielādēts:** {DOWNLOADED}",
-        f"- **Statuss:** vēl nav spēkā (stāsies spēkā {label}). Šeit ir **tikai panti, kuru teksts šajā redakcijā atšķiras** no spēkā esošās redakcijas (21.10.2026.).",
+        f"- **Statuss:** vēl nav spēkā (stāsies spēkā {label}). Šeit ir **tikai panti, kuru teksts šajā redakcijā atšķiras** no spēkā esošās redakcijas ({CUR_LABEL}).",
         "- Pilnais spēkā esošais teksts: [ieroču-aprites-likums.md](./ieroču-aprites-likums.md)",
         "",
         "> Teksts pārņemts no likumi.lv bez izmaiņām. Mācību saturā šīs normas drīkst minēt tikai ar norādi, ka tās stāsies spēkā vēlāk.",
@@ -91,7 +91,7 @@ lines = [
     "# Ieroču aprites likums",
     "",
     f"- **Avots:** {IAL_URL}",
-    f"- **Redakcija:** {edition_label(cur_page)} (redakcija uz 21.10.2026., ietver 24.09.2026. grozījumus, kas stājās spēkā 21.10.2026.)",
+    f"- **Redakcija:** {edition_label(cur_page)} (redakcija uz {CUR_LABEL}, ietver 18.12.2025. un 24.09.2026. grozījumus)",
     f"- **Lejupielādēts:** {DOWNLOADED}",
     "- **Izdevējs:** Saeima · Pieņemts 14.03.2019. · Stājas spēkā 10.04.2019. · Publicēts: Latvijas Vēstnesis, 61, 27.03.2019.",
     "",

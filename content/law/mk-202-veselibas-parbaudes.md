@@ -3,7 +3,7 @@
 - **Ministru kabineta noteikumi Nr. 202** · Pieņemti 25.04.2023. · Stājas spēkā 28.04.2023. · Publicēts: Latvijas Vēstnesis , 82, 27.04.2023.
 - **Avots:** https://likumi.lv/ta/id/341445
 - **Redakcija:** sākotnējā redakcija (grozījumu nav)
-- **Lejupielādēts:** 2026-11-19
+- **Lejupielādēts:** 2026-12-01
 
 > Teksts pārņemts no likumi.lv **bez izmaiņām**. Ja noteikumi ir pretrunā ar likumu (piem., pēc likuma grozījumiem, kas stājās spēkā 21.10.2026.), noteicošais ir likums.
 > Rindas, kas sākas ar «⏳ [platformas piezīme]», pievienojām mēs.

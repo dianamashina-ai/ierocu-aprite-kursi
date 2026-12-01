@@ -3,7 +3,7 @@
 - **Ministru kabineta noteikumi Nr. 494** · Pieņemti 28.07.2020. · Stājas spēkā 07.08.2020. · Publicēts: Latvijas Vēstnesis , 150, 06.08.2020.
 - **Avots:** https://likumi.lv/ta/id/316509
 - **Redakcija:** 14.08.2025.-... Spēkā esošā
-- **Lejupielādēts:** 2026-11-19
+- **Lejupielādēts:** 2026-12-01
 
 > Teksts pārņemts no likumi.lv **bez izmaiņām**. Ja noteikumi ir pretrunā ar likumu (piem., pēc likuma grozījumiem, kas stājās spēkā 21.10.2026.), noteicošais ir likums.
 > Rindas, kas sākas ar «⏳ [platformas piezīme]», pievienojām mēs.

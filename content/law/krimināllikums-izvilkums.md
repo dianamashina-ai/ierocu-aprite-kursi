@@ -1,8 +1,8 @@
 # Krimināllikums — izvilkums
 
 - **Avots:** https://likumi.lv/ta/id/88966-kriminallikums
-- **Redakcija:** 05.11.2026.-24.11.2026. Spēkā esošā
-- **Lejupielādēts:** 2026-11-19
+- **Redakcija:** 25.11.2026.-... Spēkā esošā
+- **Lejupielādēts:** 2026-12-01
 - **Izdevējs:** Saeima · Pieņemts 17.06.1998. · Stājas spēkā 01.04.1999.
 
 > Tikai panti, kas vajadzīgi kvalifikācijas pārbaudījuma tēmām. Teksts pārņemts no likumi.lv **bez izmaiņām**.

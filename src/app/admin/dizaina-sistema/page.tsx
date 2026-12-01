@@ -204,7 +204,7 @@ export default function DesignSystemPage() {
             <p className="flex items-center gap-1.5 font-semibold text-warn">
               <TriangleAlert aria-hidden="true" className="size-4" /> Likuma izmaiņas
             </p>
-            <p className="mt-1.5">No 2026. gada 1. decembra atļaujas izsniegs uz nenoteiktu laiku.</p>
+            <p className="mt-1.5">Kopš 2026. gada 1. decembra atļaujas izsniedz uz nenoteiktu laiku.</p>
           </aside>
         </div>
       </Section>

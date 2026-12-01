@@ -1,8 +1,8 @@
 # Ieroču aprites likums
 
 - **Avots:** https://likumi.lv/ta/id/305818-ierocu-aprites-likums
-- **Redakcija:** 21.10.2026.-30.11.2026. Spēkā esošā (redakcija uz 21.10.2026., ietver 24.09.2026. grozījumus, kas stājās spēkā 21.10.2026.)
-- **Lejupielādēts:** 2026-11-19
+- **Redakcija:** 01.12.2026.-31.12.2029. Spēkā esošā (redakcija uz 01.12.2026., ietver 18.12.2025. un 24.09.2026. grozījumus)
+- **Lejupielādēts:** 2026-12-01
 - **Izdevējs:** Saeima · Pieņemts 14.03.2019. · Stājas spēkā 10.04.2019. · Publicēts: Latvijas Vēstnesis, 61, 27.03.2019.
 
 > Oficiālais teksts pārņemts no likumi.lv **bez izmaiņām** (pantu, daļu un punktu numuri, formulējumi, grozījumu piezīmes).
@@ -12,9 +12,8 @@
 
 | Pants | Mainās no | Jaunā redakcija |
 |---|---|---|
-| 16. pants. Ieroča atļaujas izsniegšana | 01.12.2026., 01.01.2030. | [01.12.2026.](./ieroču-aprites-likums.redakcija-2026-12-01.md), [01.01.2030.](./ieroču-aprites-likums.redakcija-2030-01-01.md) |
-| 71. pants. Treniņšaušanas un šaušanas sacensību noteikumi | 01.12.2026., 01.01.2030. | [01.12.2026.](./ieroču-aprites-likums.redakcija-2026-12-01.md), [01.01.2030.](./ieroču-aprites-likums.redakcija-2030-01-01.md) |
 | 3.^1 pants. Iesniegumu iesniegšana Valsts policijai un Valsts policijas izdoto administratīvo aktu paziņošana | 01.01.2030. | [01.01.2030.](./ieroču-aprites-likums.redakcija-2030-01-01.md) |
+| 16. pants. Ieroča atļaujas izsniegšana | 01.01.2030. | [01.01.2030.](./ieroču-aprites-likums.redakcija-2030-01-01.md) |
 | 17. pants. Ieroča iegādāšanās atļauja | 01.01.2030. | [01.01.2030.](./ieroču-aprites-likums.redakcija-2030-01-01.md) |
 | 18. pants. Ieroča glabāšanas atļauja | 01.01.2030. | [01.01.2030.](./ieroču-aprites-likums.redakcija-2030-01-01.md) |
 | 19. pants. Ieroča nēsāšanas atļauja | 01.01.2030. | [01.01.2030.](./ieroču-aprites-likums.redakcija-2030-01-01.md) |
@@ -613,15 +612,15 @@ Latvijā ir aizliegta:
 
 (1^1) (Daļa stājas spēkā 01.01.2030. un iekļauta likuma redakcijā uz 01.01.2030. Sk. pārejas noteikumu 22. punktu)
 
-(2) Valsts policija izsniedz ieroča glabāšanas atļaujas, nēsāšanas atļaujas, ieroču kolekcijas atļaujas, Eiropas šaujamieroču apliecības uz pieciem gadiem, bet medību un sporta lietojumam — uz nenoteiktu laiku, nodrošinot atļauju periodisku pārskatīšanu ne retāk kā reizi piecos gados.
+(2) Valsts policija izsniedz Eiropas šaujamieroču apliecības uz pieciem gadiem, bet ieroča glabāšanas atļaujas, nēsāšanas atļaujas, ieroču kolekcijas atļaujas — uz nenoteiktu laiku, nodrošinot atļauju periodisku pārskatīšanu ne retāk kā reizi piecos gados.
 
 (3) Prasības attiecībā uz ieroču atļauju saņemšanu un kārtību, kādā Valsts policija izsniedz un pārskata ieroču atļaujas vai atsaka tās izsniegt, kā arī prasības, kas jāievēro attiecīgo atļauju darbības laikā, nosaka Ministru kabinets.
 
 (4) Par jebkāda veida ieroča atļaujas, atkārtotas atļaujas, atļaujas dublikāta, Eiropas šaujamieroču apliecības izsniegšanu un Eiropas šaujamieroču apliecības derīguma termiņa pagarināšanu maksājama valsts nodeva. Valsts nodevas apmēru, atvieglojumus un maksāšanas kārtību nosaka Ministru kabinets.
 
-> (Ar grozījumiem, kas izdarīti ar 18.12.2025. un 24.09.2026. likumu, kas stājas spēkā 21.10.2026. Otrās daļas jaunā redakcija stājas spēkā 01.12.2026. un iekļauta likuma redakcijā uz 01.12.2026. Grozījums ceturtajā daļā par vārdu "atkārtotas atļaujas, atļaujas dublikāta" izslēgšanu stājas spēkā 01.01.2030. un iekļauts likuma redakcijā uz 01.01.2030. Sk. pārejas noteikumu 21. un 22. punktu)
+> (Ar grozījumiem, kas izdarīti ar 18.12.2025. un 24.09.2026. likumu, kas stājas spēkā 21.10.2026. Otrās daļas jaunā redakcija stājas spēkā 01.12.2026. Grozījums ceturtajā daļā par vārdu "atkārtotas atļaujas, atļaujas dublikāta" izslēgšanu stājas spēkā 01.01.2030. un iekļauts likuma redakcijā uz 01.01.2030. Sk. pārejas noteikumu 21. un 22. punktu)
 
-> ⏳ [platformas piezīme] Šī panta teksts mainās no [01.12.2026.](./ieroču-aprites-likums.redakcija-2026-12-01.md) un [01.01.2030.](./ieroču-aprites-likums.redakcija-2030-01-01.md). Līdz tam ir spēkā augstāk redzamā redakcija.
+> ⏳ [platformas piezīme] Šī panta teksts mainās no [01.01.2030.](./ieroču-aprites-likums.redakcija-2030-01-01.md). Līdz tam ir spēkā augstāk redzamā redakcija.
 
 ### 17. pants. Ieroča iegādāšanās atļauja
 
@@ -1377,11 +1376,9 @@ Juridiskajām personām, kuras veic savu profesionālo darbību kultūras jomā,
 
 (9) Šautuvēs aizliegts izmantot ieroci, kā arī uzturēties personām, kuras ir alkohola, narkotisko, psihotropo, toksisko vai citu apreibinošo vielu ietekmē. Minētajām personām aizliegts izsniegt ieročus un munīciju.
 
-(10) Kārtību, kādā Latvijā notiek treniņšaušana un šaušanas sporta sacensības, kā arī šautuvēs ievērojamos drošības noteikumus nosaka Ministru kabinets.
+(10) Kārtību, kādā Latvijā notiek treniņšaušana un šaušanas sacensības, kā arī šautuvēs ievērojamos drošības noteikumus nosaka Ministru kabinets.
 
-> (Ar grozījumiem, kas izdarīti ar 18.12.2025. likumu, kas stājas spēkā 20.01.2026. Grozījums desmitajā daļā par vārdu "šaušanas sporta sacensības" aizstāšanu ar vārdiem "šaušanas sacensības" stājas spēkā 01.12.2026. un iekļauts likuma redakcijā 01.12.2026. Sk. pārejas noteikumu 20. punktu)
-
-> ⏳ [platformas piezīme] Šī panta teksts mainās no [01.12.2026.](./ieroču-aprites-likums.redakcija-2026-12-01.md) un [01.01.2030.](./ieroču-aprites-likums.redakcija-2030-01-01.md). Līdz tam ir spēkā augstāk redzamā redakcija.
+> (Ar grozījumiem, kas izdarīti ar 18.12.2025. likumu, kas stājas spēkā 20.01.2026. Grozījums desmitajā daļā par vārdu "šaušanas sporta sacensības" aizstāšanu ar vārdiem "šaušanas sacensības" stājas spēkā 01.12.2026. Sk. pārejas noteikumu 20. punktu)
 
 ### 72. pants. Šaušanas instruktoru un treneru sertificēšana
 
@@ -1935,11 +1932,11 @@ Administratīvā pārkāpuma procesu par šā likuma 98., 99., 100., 101. un 102
 
 ### 20. Grozījums šā likuma 71. panta desmitajā daļā par vārdu "šaušanas sporta sacensības" aizstāšanu ar vārdiem "šaušanas sacensības" stājas spēkā 2026. gada 1. decembrī.
 
-> (18.12.2025. likuma redakcijā, kas stājas spēkā 20.01.2026. Minētais grozījums iekļauts likuma redakcijā uz 01.12.2026.)
+> (18.12.2025. likuma redakcijā, kas stājas spēkā 20.01.2026.)
 
 ### 21. Grozījums par šā likuma 16. panta otrās daļas izteikšanu jaunā redakcijā stājas spēkā 2026. gada 1. decembrī.
 
-> (18.12.2025. likuma redakcijā ar grozījumiem, kas izdarīti ar 24.09.2026. likumu, kas stājas spēkā 21.10.2026. Minētais grozījums iekļauts likuma redakcijā uz 01.12.2026.)
+> (18.12.2025. likuma redakcijā ar grozījumiem, kas izdarīti ar 24.09.2026. likumu, kas stājas spēkā 21.10.2026.)
 
 ### 22. Grozījums par šā likuma papildināšanu ar 3.^1 pantu, grozījumi šā likuma 16. pantā par tā papildināšanu ar 1.^1 daļu, trešajā daļā par vārdu "pagarina to darbības termiņu" izslēgšanu un ceturtajā daļā par vārdu "atkārtotas atļaujas, atļaujas dublikāta" izslēgšanu, grozījums par šā likuma 17. panta izslēgšanu, grozījumi par šā likuma 18. un 19. panta izteikšanu jaunā redakcijā, 20. panta izslēgšanu, 21. panta izteikšanu jaunā redakcijā, grozījums šā likuma 24. panta pirmās daļas 7. punktā par vārdu "ieročus, munīciju un attiecīgo ieroča atļauju" aizstāšanu ar vārdiem "ieročus un munīciju" un par panta ceturtās daļas izslēgšanu, grozījumi par šā likuma 26. panta trešās daļas izslēgšanu, 27. panta piektās daļas izslēgšanu un sestās daļas 3. punkta izslēgšanu, 29. panta otrās daļas izslēgšanu, grozījums šā likuma 31. panta otrajā daļā par vārdu "un saņemt attiecīgo ieroča atļauju" izslēgšanu, grozījums par šā likuma 33. panta ceturtās daļas izteikšanu jaunā redakcijā, grozījums šā likuma 35. panta pirmajā daļā par vārdu "iegādāšanās vai" izslēgšanu, grozījumi šā likuma 40. panta pirmajā daļā par vārda "iegādāšanās" aizstāšanu ar vārdu "glabāšanas", otrajā daļā par vārdu "iegādāšanās vai piecu darbdienu laikā pēc attiecīgā šaujamieroča" izslēgšanu, 52. panta pirmajā daļā par vārdu "ieroču iegādāšanās atļauju un" izslēgšanu, 53. panta pirmajā daļā par vārdu "ieroču iegādāšanās atļauju un" izslēgšanu, 56. panta pirmajā un otrajā daļā par vārdu "ieroču realizēšanas atļauju un" izslēgšanu, par 72. panta desmitās daļas izslēgšanu, grozījumi šā likuma 73. pantā par tā papildināšanu ar 3.^1 daļu, piektās daļas izslēgšanu, sestās daļas vārdu "dublikāta un atkārtotas licences izsniegšanu" izslēgšanu, septītās daļas izteikšanu jaunā redakcijā, astotās un devītās daļas izslēgšanu un grozījums par šā likuma 87. panta izteikšanu jaunā redakcijā stājas spēkā 2030. gada 1. janvārī.
 
