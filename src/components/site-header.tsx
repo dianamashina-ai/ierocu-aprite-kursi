@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { getCurrentUser } from "@/lib/auth/session";
 import { hasFullAccess } from "@/lib/billing/access";
+import { isAdmin } from "@/lib/admin";
 import { SiteNav, type NavItem } from "./site-nav";
 
 export async function SiteHeader() {
@@ -29,7 +30,7 @@ export async function SiteHeader() {
           {/* eslint-disable-next-line @next/next/no-img-element -- vektora logotips, optimizācija nav vajadzīga */}
           <img src="/logo-macibu-kurss.svg" alt="Ieroču atļauja — LPSC mācību kurss" width={235} height={40} className="h-9 w-auto sm:h-11" />
         </Link>
-        <SiteNav items={items} signedIn={Boolean(user)} showBuy={Boolean(user) && !access} />
+        <SiteNav items={items} signedIn={Boolean(user)} showBuy={Boolean(user) && !access} admin={isAdmin(user)} />
       </div>
     </header>
   );

@@ -61,15 +61,21 @@ function useActiveSection(ids: string[], enabled: boolean) {
   return active;
 }
 
+/** Administratora poga — melna, vienmēr pēdējā galvenē. */
+const adminCls = (size = "min-h-12 px-5") =>
+  `inline-flex items-center justify-center rounded-xl bg-ink font-semibold text-white transition-colors hover:bg-ink/85 ${size}`;
+
 /** Galvenā navigācija: datorā — rinda centrā, telefonā — izvēlne. */
 export function SiteNav({
   items,
   signedIn,
   showBuy,
+  admin = false,
 }: {
   items: NavItem[];
   signedIn: boolean;
   showBuy: boolean;
+  admin?: boolean;
 }) {
   const path = usePathname();
   const [open, setOpen] = useState(false);
@@ -97,7 +103,7 @@ export function SiteNav({
                 <Link
                   href={it.href}
                   aria-current={active ? (sectionOf(it.href) ? "location" : "page") : undefined}
-                  className={`inline-flex min-h-11 items-center whitespace-nowrap rounded-lg px-3 text-[15px] transition-colors hover:bg-accent-soft ${
+                  className={`inline-flex min-h-11 items-center whitespace-nowrap rounded-lg px-2 text-[15px] 2xl:px-3 transition-colors hover:bg-accent-soft ${
                     active
                       ? "font-semibold text-ink"
                       : "font-normal text-muted hover:text-ink"
@@ -115,19 +121,24 @@ export function SiteNav({
               <Link
                 href="/konts"
                 aria-current={onAccount ? "page" : undefined}
-                className="btn-secondary ml-2 min-h-11 px-4 text-sm"
+                className="btn-secondary ml-2 min-h-11 whitespace-nowrap px-4 text-sm"
               >
                 Mans konts
               </Link>
               {showBuy && (
-                <Link href="/iegadaties" className="btn-primary ml-2 min-h-11 px-4 text-sm">
+                <Link href="/iegadaties" className="btn-primary ml-2 min-h-11 whitespace-nowrap px-4 text-sm">
                   Pilna piekļuve
+                </Link>
+              )}
+              {admin && (
+                <Link href="/admin" className={`ml-2 whitespace-nowrap ${adminCls("min-h-11 px-4 text-sm")}`}>
+                  Admin
                 </Link>
               )}
             </>
           ) : (
             <>
-              <Link href="/pieslegties" className="btn-secondary ml-2 min-h-11 px-4 text-sm">
+              <Link href="/pieslegties" className="btn-secondary ml-2 min-h-11 whitespace-nowrap px-4 text-sm">
                 Pieslēgties
               </Link>
               <Link href="/registreties" className="btn-primary ml-2 min-h-11 gap-2 px-4 text-sm">
@@ -191,11 +202,16 @@ export function SiteNav({
                 </>
               )}
             </ul>
-            {(showBuy || !signedIn) && (
+            {(showBuy || !signedIn || admin) && (
               <div className="flex flex-wrap gap-2 py-3">
                 {showBuy && (
                   <Link href="/iegadaties" className="btn-primary">
                     Pilna piekļuve
+                  </Link>
+                )}
+                {admin && (
+                  <Link href="/admin" className={adminCls()}>
+                    Admin
                   </Link>
                 )}
                 {!signedIn && (

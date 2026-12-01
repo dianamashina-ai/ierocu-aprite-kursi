@@ -2,8 +2,7 @@
 
 import { usePathname, useRouter } from "next/navigation";
 import { useCallback, useEffect, useRef, useState, useTransition } from "react";
-import Link from "next/link";
-import { Check, Settings, MessageSquarePlus, Pencil, X } from "lucide-react";
+import { Check, MessageSquarePlus, Pencil, X } from "lucide-react";
 import { addNoteAction, notesForPathAction, setNoteStatusAction } from "@/app/actions/notes";
 import { setAdminViewAction } from "@/app/actions/admin";
 
@@ -212,14 +211,6 @@ export function NotesOverlay({ viewFull = false }: { viewFull?: boolean }) {
             <a href="/labojumi" className="underline">visi labojumi</a>
           </div>
         )}
-        <Link
-          href="/admin"
-          aria-label="Administrēšana"
-          title="Administrēšana"
-          className="inline-flex size-12 items-center justify-center rounded-full border border-line bg-white text-ink shadow-xl hover:bg-surface"
-        >
-          <Settings className="size-5" aria-hidden="true" />
-        </Link>
         <button
           type="button"
           onClick={() => {
