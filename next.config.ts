@@ -32,6 +32,8 @@ const securityHeaders = [
 ];
 
 const nextConfig: NextConfig = {
+  // rēķina PDF fonti tiek nolasīti izpildes laikā
+  outputFileTracingIncludes: { "/rekins/[id]/pdf": ["./src/assets/fonts/**"] },
   async headers() {
     const headers = [...securityHeaders];
     // Līdz palaišanai: aizliegums meklētājiem arī HTTP galvenē (SITE_INDEXING=1 to noņem)

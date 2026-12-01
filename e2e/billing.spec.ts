@@ -36,6 +36,12 @@ test("pirkums: forma prasa piekrišanu → testa maksājums → piekļuve un rē
   await buyAccess(page, "Jānis Bērziņš");
   await page.getByRole("link", { name: "Skatīt rēķinu" }).click();
   await expect(page.getByRole("heading", { name: /PVN rēķins Nr\. IE-\d{4}-\d{5}/ })).toBeVisible();
+  // rēķinu var lejupielādēt kā PDF
+  const pdfHref = await page.getByRole("link", { name: "Lejupielādēt PDF" }).getAttribute("href");
+  const pdf = await page.request.get(pdfHref!);
+  expect(pdf.headers()["content-type"]).toBe("application/pdf");
+  expect(pdf.headers()["content-disposition"]).toMatch(/attachment; filename="rekins-IE-\d{4}-\d{5}\.pdf"/);
+  expect((await pdf.body()).subarray(0, 5).toString()).toBe("%PDF-");
   await expect(page.locator("article").getByText("LV40103643291")).toBeVisible();
   await expect(page.getByText("99,17 €").filter({ visible: true }).first()).toBeVisible();
   await expect(page.getByText("20,83 €")).toBeVisible();

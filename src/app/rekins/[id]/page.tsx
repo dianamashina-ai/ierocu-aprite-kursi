@@ -21,7 +21,7 @@ export default async function InvoicePage({ params }: { params: Promise<{ id: st
   return (
     <div className="mx-auto max-w-3xl px-4 py-8 print:p-0">
       <div className="mb-4 flex justify-end print:hidden">
-        <PrintButton />
+        <PrintButton pdfHref={`/rekins/${order.id}/pdf`} />
       </div>
       <article className="rounded-2xl border border-line bg-white p-6 sm:p-10 print:border-0 print:p-0">
         <header className="flex flex-wrap items-start justify-between gap-4 border-b border-line pb-6">
