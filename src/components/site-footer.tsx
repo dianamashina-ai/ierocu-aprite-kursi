@@ -7,6 +7,8 @@ const COURSE_LINKS = [
   { href: "/#programma", label: "Mācību kurss" },
   { href: "/registreties", label: "Sākt bez maksas" },
   { href: "/iegadaties", label: "Iegādāties" },
+  { href: "/ierocu-atlaujas-eksamens", label: "Par eksāmenu" },
+  { href: "/ka-iegut-ierocu-atlauju", label: "Kā iegūt atļauju" },
 ];
 
 /** Apakšējā josla — vienāda viesiem un pieslēgtiem lietotājiem. */

@@ -26,6 +26,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   return [
     page("/", 1, "weekly"),
     page("/jautajumi", 0.9, "weekly"),
+    page("/ierocu-atlaujas-eksamens", 0.9),
+    page("/ka-iegut-ierocu-atlauju", 0.8),
     page("/iegadaties", 0.6),
     page("/registreties", 0.5),
     ...mods.filter((m) => !isFreeModule(m.id)).map((m) => page(`/modulis/${m.id}`, 0.7)),

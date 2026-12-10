@@ -1,4 +1,5 @@
 import Link from "next/link";
+import type { Metadata } from "next";
 import { lessonExcerpt } from "@/lib/content/lesson-markdown";
 import { ArrowUpRight, Lock } from "lucide-react";
 import { getCourseOverview } from "@/lib/content/queries";
@@ -32,6 +33,17 @@ function greetingName(u: { name: string; email: string } | null) {
     return null;
   return name.split(/\s+/)[0];
 }
+
+const HOME_TITLE = "Ieroču atļaujas eksāmens — visi 515 jautājumi ar skaidrojumiem";
+const HOME_DESCRIPTION =
+  "Mācību kurss Valsts policijas kvalifikācijas pārbaudījumam: teorija pa tēmām, visi oficiālie jautājumi un eksāmena simulācija (40 jautājumi, 40 minūtes). 1. modulis — bez maksas.";
+
+export const metadata: Metadata = {
+  title: { absolute: HOME_TITLE },
+  description: HOME_DESCRIPTION,
+  alternates: { canonical: "/" },
+  openGraph: { type: "website", locale: "lv_LV", siteName: "Ieroču atļauja", title: HOME_TITLE, description: HOME_DESCRIPTION },
+};
 
 export default async function HomePage() {
   const [course, user] = await Promise.all([
