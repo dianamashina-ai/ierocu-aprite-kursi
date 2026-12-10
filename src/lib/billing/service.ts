@@ -128,7 +128,11 @@ export async function applyPaymentEvent(ev: PaymentEvent, provider: ProviderName
     const [updated] = await tx.update(schema.orders).set(set).where(eq(schema.orders.id, order.id)).returning();
     return { changed: true, becamePaid: set.status === "paid", order: updated };
   });
-  if (result.becamePaid && result.order) await sendReceipt(result.order).catch((e) => console.error("Rēķina e-pasts:", e));
+  if (result.becamePaid && result.order) {
+    await sendReceipt(result.order).catch((e) => console.error("Rēķina e-pasts:", e));
+    // administratoriem — par katru pirkumu (neatkarīgi no tā, vai pircēja vēstule aizgāja)
+    await notifyAdminsPurchase(result.order).catch((e) => console.error("Admin e-pasts:", e));
+  }
   return result;
 }
 
@@ -150,23 +154,34 @@ async function sendReceipt(order: typeof schema.orders.$inferSelect) {
     subject: `Paldies par pirkumu — ${product.title}, rēķins ${order.invoiceNumber}`,
     text: lines.join("\n") + "\n",
   });
-  if (product.includesLesson) await notifyAdminsLesson(order, product.title).catch((e) => console.error("Admin e-pasts:", e));
 }
 
-/** Administratoriem: jauns praktiskās nodarbības pirkums — jāsazinās ar pircēju. */
-async function notifyAdminsLesson(order: typeof schema.orders.$inferSelect, title: string) {
-  const to = (process.env.ADMIN_EMAILS ?? "")
+/** Administratoru adreses no ADMIN_EMAILS (komati, semikoli vai atstarpes). */
+const adminEmails = () =>
+  (process.env.ADMIN_EMAILS ?? "")
     .split(/[,;\s]+/)
     .map((e) => e.trim().replace(/^["'<]+|["'>]+$/g, ""))
     .filter(Boolean);
-  for (const addr of to)
+
+/** Administratoriem: paziņojums par katru apmaksātu pirkumu; nodarbībai — arī aicinājums sazināties. */
+async function notifyAdminsPurchase(order: typeof schema.orders.$inferSelect) {
+  const product = productByCode((order.productCode as ProductCode) ?? "course");
+  const method = order.provider === "montonio" ? "Montonio" : order.provider === "stripe" ? "Stripe" : order.provider === "manual" ? "manuāli" : "tests";
+  const lines = [
+    `${product.title} — ${formatEuro(order.amountCents)} (rēķins ${order.invoiceNumber}, ${method}).`,
+    "",
+    `Vārds: ${order.buyer.name}`,
+    `E-pasts: ${order.buyer.email}`,
+    product.includesLesson ? `Tālrunis: ${order.buyer.phone ?? "—"}` : "",
+    "",
+    product.includesLesson ? "Sazinies, lai saskaņotu praktiskās nodarbības datumu un laiku." : "",
+    `${siteUrl()}/admin/pasutijumi`,
+  ].filter((l, i, arr) => l !== "" || (i > 0 && arr[i - 1] !== ""));
+  for (const addr of adminEmails())
     await sendEmail({
       to: addr,
-    subject: `Jauns pieteikums praktiskajai nodarbībai — ${order.buyer.name}`,
-    text:
-      `${title}, ${formatEuro(order.amountCents)} (rēķins ${order.invoiceNumber}).\n\n` +
-      `Vārds: ${order.buyer.name}\nE-pasts: ${order.buyer.email}\nTālrunis: ${order.buyer.phone ?? "—"}\n\n` +
-      `Sazinies, lai saskaņotu nodarbības datumu un laiku.\n${siteUrl()}/admin/pasutijumi\n`,
+      subject: `${product.includesLesson ? "Jauns pirkums ar nodarbību" : "Jauns pirkums"}: ${product.title}, ${formatEuro(order.amountCents)} — ${order.buyer.name}`,
+      text: lines.join("\n") + "\n",
     });
 }
 

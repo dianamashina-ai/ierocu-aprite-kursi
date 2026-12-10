@@ -34,6 +34,10 @@ test("pirkums: forma prasa piekrišanu → testa maksājums → piekļuve un rē
   await expect(page).toHaveURL(/\/iegadaties$/);
 
   await buyAccess(page, "Jānis Bērziņš");
+  // administratoriem (ADMIN_EMAILS) aiziet paziņojums par pirkumu
+  const outbox = await (await page.request.get("/api/dev/outbox")).json();
+  const notice = outbox.find((m: { to: string; subject: string; text: string }) => m.to === "labotajs-e2e@example.com" && /Jauns pirkums: .*120,00\s€ — Jānis Bērziņš/.test(m.subject));
+  expect(notice?.text).toMatch(/rēķins IE-\d{4}-\d{5}/);
   await page.getByRole("link", { name: "Skatīt rēķinu" }).click();
   await expect(page.getByRole("heading", { name: /PVN rēķins Nr\. IE-\d{4}-\d{5}/ })).toBeVisible();
   // rēķinu var lejupielādēt kā PDF
