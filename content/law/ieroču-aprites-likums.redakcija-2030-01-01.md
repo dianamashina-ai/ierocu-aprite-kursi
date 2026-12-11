@@ -1,8 +1,8 @@
 # Ieroču aprites likums — redakcija uz 01.01.2030.
 
 - **Avots:** https://likumi.lv/ta/id/305818-ierocu-aprites-likums/redakcijas-datums/2030/01/01
-- **Lejupielādēts:** 2026-11-19
-- **Statuss:** vēl nav spēkā (stāsies spēkā 01.01.2030.). Šeit ir **tikai panti, kuru teksts šajā redakcijā atšķiras** no spēkā esošās redakcijas (21.10.2026.).
+- **Lejupielādēts:** 2026-12-01
+- **Statuss:** vēl nav spēkā (stāsies spēkā 01.01.2030.). Šeit ir **tikai panti, kuru teksts šajā redakcijā atšķiras** no spēkā esošās redakcijas (01.12.2026.).
 - Pilnais spēkā esošais teksts: [ieroču-aprites-likums.md](./ieroču-aprites-likums.md)
 
 > Teksts pārņemts no likumi.lv bez izmaiņām. Mācību saturā šīs normas drīkst minēt tikai ar norādi, ka tās stāsies spēkā vēlāk.
@@ -336,40 +336,6 @@
 (2) Fiziskās personas trešās valstīs var realizēt Latvijā reģistrētus un tām piederošus A, B un C kategorijas šaujamieročus, to maināmās būtiskās sastāvdaļas, kā arī D kategorijas lielas enerģijas pneimatiskos ieročus, saņemot attiecīgajā trešās valsts kompetentajā iestādē ieroča ievešanas atļauju, un pēc minētās atļaujas saņemšanas saņemt Valsts policijā pārvadāšanas vai pārsūtīšanas atļauju.
 
 > (Ar grozījumiem, kas izdarīti ar 18.12.2025. likumu, kas stājas spēkā 20.01.2026. Grozījumi pirmajā un otrajā daļā par vārdu "ieroču realizēšanas atļauju un" izslēgšanu stājas spēkā 01.01.2030. Sk. pārejas noteikumu 22. punktu)
-
----
-
-### 71. pants. Treniņšaušanas un šaušanas sacensību noteikumi
-
-(1) Par treniņšaušanas nodarbību un šaušanas sacensību vispārējo drošības noteikumu ievērošanu, kā arī par tehniskajiem un organizatoriskajiem pasākumiem dalībnieku, skatītāju un citu personu drošības garantēšanai treniņšaušanas nodarbību laikā ir atbildīgs šautuves īpašnieks. Par drošības noteikumu ievērošanu konkrēta šāvēja vai šāvēju grupas treniņos ir atbildīgs treneris vai šaušanas instruktors, kas vada treniņu. Par konkrētām darbībām ar ieroci treniņos un sacensībās ir atbildīgs ieroča lietotājs.
-
-(2) Šaušanas sporta sacensību laikā par dalībnieku, skatītāju un citu personu drošību, kā arī par medicīniskās palīdzības nodrošināšanu ir atbildīgs sacensību organizators un normatīvajos aktos noteiktajā kārtībā atzītās sporta federācijas sertificēts sacensību galvenais tiesnesis.
-
-(3) Šaujamieročus, lielas enerģijas pneimatiskos ieročus, kā arī aukstos ieročus (lokus un arbaletus) atļauts izmantot treniņšaušanā un šaušanas sacensībās tikai atbilstošas kategorijas šautuvēs. Par treniņšaušanu neuzskata medību šaujamieroču vai medībām klasificētu lielas enerģijas pneimatisko ieroču pārbaudi medību platībās medību laikā. Minēto medību ieroču pārbaudes laikā ievēro drošības prasības, lai novērstu kaitējumu cilvēkiem, dzīvniekiem, mantai un videi, kā arī neapdraudētu sabiedrisko drošību un neradītu sabiedriskās kārtības traucējumus.
-
-(4) Mazas enerģijas pneimatiskos ieročus, kā arī metamos aukstos ieročus un lokus, kuru bultām nav medību uzgaļu, atļauts izmantot norobežotā vietā, ievērojot drošības prasības, lai novērstu kaitējumu cilvēkiem, dzīvniekiem, mantai un videi, kā arī neapdraudētu sabiedrisko drošību un neradītu sabiedriskās kārtības traucējumus.
-
-(5) Treniņšaušana otrās kategorijas šautuvēs notiek tikai sertificēta šaušanas instruktora vai trenera uzraudzībā. Instruktora un trenera likumīgās prasības šautuvē personām ir obligātas.
-
-(6) Šautuvēs tiek noteikts šāds treniņšaušanas vai šaušanas sacensību dalībnieku minimālais vecums:
-
-- 1) pirmās kategorijas šautuvēs — neierobežots;
-
-- 2) šaušanai ar mazkalibra B vai C kategorijas vītņstobra šaujamieročiem, kuru munīcijai ir apmales kapsele, ar C kategorijas viena šāviena garstobra—gludstobra šaujamieroci, kā arī ar D kategorijas lielas enerģijas pneimatiskajiem ieročiem — 12 gadu;
-
-- 3) šaušanai ar B un C kategorijas šaujamieročiem — 16 gadu;
-
-- 4) šaušanai ar A kategorijas šaujamieročiem — 18 gadu.
-
-(7) Personas, kurām nav attiecīgo šaujamieroču glabāšanas atļaujas vai nēsāšanas atļaujas, treniņšaušanu vai šaušanu sporta sacensībās veic tikai sertificēta šaušanas instruktora vai trenera vadībā.
-
-(8) Nepilngadīgām personām, kuras sasniegušas šā panta sestajā daļā minēto vecumu, atļauts šautuvēs izmantot attiecīgās kategorijas šaujamieročus vai lielas enerģijas pneimatiskos ieročus tikai tad, ja treniņšaušanu organizē ar šaušanas sportu saistīta juridiskā persona vai izglītības iestāde vai ja nepilngadīgā persona šautuvi apmeklē vecāku vai likumisko pārstāvju pavadībā.
-
-(9) Šautuvēs aizliegts izmantot ieroci, kā arī uzturēties personām, kuras ir alkohola, narkotisko, psihotropo, toksisko vai citu apreibinošo vielu ietekmē. Minētajām personām aizliegts izsniegt ieročus un munīciju.
-
-(10) Kārtību, kādā Latvijā notiek treniņšaušana un šaušanas sacensības, kā arī šautuvēs ievērojamos drošības noteikumus nosaka Ministru kabinets.
-
-> (Ar grozījumiem, kas izdarīti ar 18.12.2025. likumu, kas stājas spēkā 20.01.2026. Grozījums desmitajā daļā par vārdu "šaušanas sporta sacensības" aizstāšanu ar vārdiem "šaušanas sacensības" stājas spēkā 01.12.2026. Sk. pārejas noteikumu 20. punktu)
 
 ---
 

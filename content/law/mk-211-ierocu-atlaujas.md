@@ -3,7 +3,7 @@
 - **Ministru kabineta noteikumi Nr. 211** · Pieņemti 21.05.2019. · Stājas spēkā 15.06.2019. · Publicēts: Latvijas Vēstnesis , 120, 14.06.2019.
 - **Avots:** https://likumi.lv/ta/id/307504
 - **Redakcija:** 13.04.2024.-... Spēkā esošā
-- **Lejupielādēts:** 2026-11-19
+- **Lejupielādēts:** 2026-12-01
 
 > Teksts pārņemts no likumi.lv **bez izmaiņām**. Ja noteikumi ir pretrunā ar likumu (piem., pēc likuma grozījumiem, kas stājās spēkā 21.10.2026.), noteicošais ir likums.
 > Rindas, kas sākas ar «⏳ [platformas piezīme]», pievienojām mēs.

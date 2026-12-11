@@ -3,7 +3,7 @@
 - **Ministru kabineta noteikumi Nr. 191** · Pieņemti 07.04.2020. · Stājas spēkā 10.04.2020. · Publicēts: Latvijas Vēstnesis , 71, 09.04.2020.
 - **Avots:** https://likumi.lv/ta/id/313821
 - **Redakcija:** sākotnējā redakcija (grozījumu nav)
-- **Lejupielādēts:** 2026-11-19
+- **Lejupielādēts:** 2026-12-01
 
 > Teksts pārņemts no likumi.lv **bez izmaiņām**. Ja noteikumi ir pretrunā ar likumu (piem., pēc likuma grozījumiem, kas stājās spēkā 21.10.2026.), noteicošais ir likums.
 > Rindas, kas sākas ar «⏳ [platformas piezīme]», pievienojām mēs.
