@@ -1,6 +1,4 @@
 import Link from "next/link";
-import { LESSON_PRODUCT } from "@/config/pricing";
-import { formatEuro } from "@/lib/format";
 import { GuideCta, GuidePage, Sources } from "@/components/guide/guide-page";
 
 export const metadata = {
@@ -88,7 +86,7 @@ export default function PermitGuidePage() {
       <GuideCta
         title="Sagatavojies eksāmenam"
         text="Kursā ir visa eksāmenam vajadzīgā teorija un visi 515 oficiālie jautājumi ar skaidrojumiem. 1. modulis — bez maksas."
-        secondary={{ href: "/#cena", label: `Praktiskā nodarbība šautuvē — ${formatEuro(LESSON_PRODUCT.amountCents)}` }}
+        secondary={{ href: "/iegadaties", label: "Iegādāties pilnu kursu" }}
       />
     </GuidePage>
   );

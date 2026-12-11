@@ -78,6 +78,13 @@
       "when": 1796108619759,
       "tag": "0010_likums_2026_12_01",
       "breakpoints": true
+    },
+    {
+      "idx": 11,
+      "version": "7",
+      "when": 1796989789022,
+      "tag": "0011_skaidrojumi_pagatne",
+      "breakpoints": true
     }
   ]
 }
