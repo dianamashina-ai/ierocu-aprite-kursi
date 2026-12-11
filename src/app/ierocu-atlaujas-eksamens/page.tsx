@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { COURSE_PRODUCT } from "@/config/pricing";
 import { formatEuro } from "@/lib/format";
-import { GH2, GList, GuideCta, GuidePage, Src } from "@/components/guide/guide-page";
+import { GH2, GList, GuideCta, GuidePage, Sources } from "@/components/guide/guide-page";
 
 export const metadata = {
   title: { absolute: "Ieroču atļaujas eksāmens — kā notiek un kā sagatavoties" },
@@ -20,44 +20,47 @@ export default function ExamGuidePage() {
     >
       <p>
         Pārbaudījums jākārto pirms šaujamieroča (izņemot medībām klasificētu) pirmreizējas iegādes, kā arī tad, ja ieroča atļauja anulēta par aprites
-        noteikumu pārkāpumiem<Src>Ieroču aprites likums, 28. pants</Src>.
+        noteikumu pārkāpumiem.
       </p>
+      <Sources>Ieroču aprites likums, 28. pants.</Sources>
 
       <GH2>Kā notiek eksāmens</GH2>
       <GList>
         <li>
-          <b>40 jautājumi, 40 minūtes.</b> Eksāmenu kārto datorā, izvēloties atbildi no piedāvātajiem variantiem<Src>MK noteikumi Nr. 191, 18. punkts</Src>.
+          <b>40 jautājumi, 40 minūtes.</b> Eksāmenu kārto datorā, izvēloties atbildi no piedāvātajiem variantiem.
         </li>
         <li>
-          <b>Drīkst kļūdīties ne vairāk kā 4 reizes.</b> Neatbildēts jautājums skaitās kā kļūda<Src>19. punkts</Src>.
+          <b>Drīkst kļūdīties ne vairāk kā 4 reizes.</b> Neatbildēts jautājums skaitās kā kļūda.
         </li>
         <li>
-          <b>Rezultātu redzi uzreiz</b> datora ekrānā<Src>20. punkts</Src>.
+          <b>Rezultātu redzi uzreiz</b> datora ekrānā.
         </li>
         <li>
-          Eksāmens notiek <b>valsts valodā</b>, patstāvīgi: nedrīkst izmantot likumus, pierakstus, telefonu vai citus palīglīdzekļus<Src>8. un 16. punkts</Src>.
+          Eksāmens notiek <b>valsts valodā</b>, patstāvīgi: nedrīkst izmantot likumus, pierakstus, telefonu vai citus palīglīdzekļus.
         </li>
       </GList>
+      <Sources>MK noteikumi Nr. 191, 8., 16., 18., 19. un 20. punkts.</Sources>
 
       <GH2>Kā pieteikties</GH2>
       <GList ordered>
         <li>
-          Iesniedz Valsts policijā <b>pieteikumu</b> pārbaudījuma kārtošanai<Src>4. punkts</Src>.
+          Iesniedz Valsts policijā <b>pieteikumu</b> pārbaudījuma kārtošanai.
         </li>
         <li>
-          Policija <b>piecu darbdienu laikā</b> paziņo eksāmena laiku<Src>6. punkts</Src>.
+          Policija <b>piecu darbdienu laikā</b> paziņo eksāmena laiku.
         </li>
         <li>
-          Pirms eksāmena samaksā <b>valsts nodevu — 65 €</b><Src>23.1. punkts</Src> un ņem līdzi personu apliecinošu dokumentu<Src>9. punkts</Src>.
+          Pirms eksāmena samaksā <b>valsts nodevu — 65 €</b> un ņem līdzi personu apliecinošu dokumentu.
         </li>
       </GList>
       <p>
-        Ja eksāmens neizdodas, to var kārtot atkārtoti — katru reizi iesniedzot pieteikumu un samaksājot nodevu<Src>22. punkts</Src>. Ja nokārto, Valsts policija
-        piecu darbdienu laikā reģistrē to Licenču un sertifikātu reģistrā<Src>21. punkts</Src>.
+        Ja eksāmens neizdodas, to var kārtot atkārtoti — katru reizi iesniedzot pieteikumu un samaksājot nodevu. Ja nokārto, Valsts policija
+        piecu darbdienu laikā reģistrē to Licenču un sertifikātu reģistrā.
       </p>
+      <Sources>MK noteikumi Nr. 191, 4., 6., 9., 21., 22. un 23.1. punkts.</Sources>
 
       <GH2>Ko jautā eksāmenā</GH2>
-      <p>Jautājumi ir no 10 tēmām<Src>3. punkts</Src>:</p>
+      <p>Jautājumi ir no 10 tēmām:</p>
       <GList>
         <li>ieroču un munīcijas klasifikācija;</li>
         <li>aprites aizliegumi;</li>
@@ -71,6 +74,7 @@ export default function ExamGuidePage() {
         <li>drošības prasības, rīkojoties ar ieroci.</li>
       </GList>
       <p>Valsts policija ir publicējusi visus 515 oficiālos jautājumus ar pareizajām atbildēm.</p>
+      <Sources>MK noteikumi Nr. 191, 3. punkts.</Sources>
 
       <GH2>Kā sagatavoties</GH2>
       <p>

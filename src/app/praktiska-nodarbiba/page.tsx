@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { PAGE_CLASS, PageHeader } from "@/components/page-header";
 import { redirect } from "next/navigation";
 import { CalendarClock, CheckCircle2 } from "lucide-react";
 import { getCurrentUser } from "@/lib/auth/session";
@@ -36,15 +37,17 @@ export default async function LessonPage() {
   const saving = COURSE_PRODUCT.amountCents + LESSON_PRODUCT.amountCents - BUNDLE_PRODUCT.amountCents;
 
   return (
-    <div className="mx-auto max-w-5xl px-4 py-10 sm:px-6 sm:py-14">
-      <h1 className="text-4xl font-semibold tracking-tight">Praktiskā nodarbība šautuvē</h1>
-      <p className="mt-4 max-w-2xl text-lg leading-relaxed text-muted">
-        Nodarbība nav obligāta ieroču atļaujas saņemšanai, bet palīdz justies drošāk, pirmo reizi turot ieroci rokās.
-      </p>
+    <div className={PAGE_CLASS}>
+      <PageHeader
+        title="Praktiskā nodarbība šautuvē"
+        lead="Nodarbība nav obligāta ieroču atļaujas saņemšanai, bet palīdz justies drošāk, pirmo reizi turot ieroci rokās."
+      />
 
-      <div className="mt-10 grid gap-6 md:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] md:items-start">
-        <div className="space-y-6">
+      {/* tāds pats platums kā Trenēties / Eksāmens / Jautājumi; secība: tavas nodarbības → piedāvājums → kursa piedāvājums → norise */}
+      <div className="flex flex-col gap-6">
+        <div className="contents">
           <ProductCard
+            className="order-2"
             code="lesson"
             courseItems={courseIncluded(course.totals, {
               questions: 40,
@@ -61,7 +64,7 @@ export default async function LessonPage() {
           />
 
           {!hasCourse && (
-            <section aria-labelledby="bundle-h" className="rounded-2xl bg-ink p-6 text-white">
+            <section aria-labelledby="bundle-h" className="order-3 rounded-2xl bg-ink p-6 text-white">
               <div className="flex flex-wrap items-start justify-between gap-2">
                 <h2 id="bundle-h" className="text-xl font-semibold">
                   Vēl nav kursa?
@@ -85,9 +88,9 @@ export default async function LessonPage() {
           )}
         </div>
 
-        <div className="space-y-6">
+        <div className="contents">
           {lessons.length > 0 && (
-            <section aria-labelledby="mine-h" className="rounded-2xl border border-line bg-white p-6">
+            <section aria-labelledby="mine-h" className="order-1 rounded-2xl border border-line bg-white p-6">
               <h2 id="mine-h" className="text-xl font-semibold">
                 Tavas nodarbības
               </h2>
@@ -137,7 +140,7 @@ export default async function LessonPage() {
             </section>
           )}
 
-          <section aria-labelledby="how-h" className="rounded-2xl border border-line bg-white p-6">
+          <section aria-labelledby="how-h" className="order-4 rounded-2xl border border-line bg-white p-6">
             <h2 id="how-h" className="text-xl font-semibold">
               Kā tas notiek
             </h2>

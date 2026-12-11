@@ -11,7 +11,7 @@ export function GuidePage({ eyebrow, title, lead, children }: { eyebrow: string;
     <div className="page-white">
       <article className="mx-auto max-w-3xl px-4 py-10 sm:px-6 sm:py-14">
         <p className="text-sm font-semibold text-accent-strong">{eyebrow}</p>
-        <h1 className="mt-2 text-4xl font-semibold tracking-tight sm:text-5xl">{title}</h1>
+        <h1 className="mt-4 text-4xl font-semibold tracking-tight sm:text-5xl">{title}</h1>
         <p className="mt-5 text-lg leading-relaxed text-muted">{lead}</p>
         <div className="legal mt-10 space-y-4 leading-relaxed">{children}</div>
         <p className="mt-12 border-t border-line pt-6 text-sm text-muted">
@@ -35,27 +35,22 @@ export function GList({ children, ordered = false }: { children: React.ReactNode
   );
 }
 
-export function Src({ children }: { children: React.ReactNode }) {
-  return <span className="text-muted"> ({children})</span>;
+/** Tiesību aktu atsauces sadaļas beigās — mazā, pelēkā tekstā, lai netraucētu lasīt. */
+export function Sources({ children }: { children: React.ReactNode }) {
+  return <p className="text-sm text-muted">Avots: {children}</p>;
 }
 
 /**
  * Aicinājums lapas beigās, atkarībā no lietotāja: viesim — sākt bez maksas; pieslēgtam bez kursa —
- * turpināt 1. moduli vai iegādāties; ar pilnu piekļuvi — turpināt mācības un izmēģinājuma eksāmens.
+ * turpināt 1. moduli vai iegādāties; ar pilnu piekļuvi — netiek rādīts.
  */
 export async function GuideCta({ title, text, secondary }: { title: string; text: string; secondary: { href: string; label: string } }) {
   const user = await getCurrentUser();
   const full = user ? await hasFullAccess(user.id) : false;
+  if (full) return null; // ar pilnu piekļuvi aicinājums nav vajadzīgs
   const view = !user
     ? { title, text, primary: { href: "/registreties", label: "Sākt bez maksas" }, secondary }
-    : full
-      ? {
-          title: "Turpini mācības",
-          text: "Tev ir pilna piekļuve: visas tēmas, 515 jautājumi ar skaidrojumiem un izmēģinājuma eksāmens.",
-          primary: { href: "/", label: "Turpināt mācības" },
-          secondary: { href: "/eksamens", label: "Izmēģinājuma eksāmens" },
-        }
-      : {
+    : {
           title: "Turpini gatavoties",
           text: `1. modulis tev jau ir pieejams. Pilnajā kursā — visi 9 moduļi un izmēģinājuma eksāmens, vienreizējs maksājums ${formatEuro(COURSE_PRODUCT.amountCents)}.`,
           primary: { href: "/", label: "Turpināt mācības" },
