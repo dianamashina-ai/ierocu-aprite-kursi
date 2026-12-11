@@ -108,7 +108,7 @@ describe.skipIf(!url)("maksājumi (DB)", async () => {
 
   it("administrācija: pārskats, pasūtījumu un lietotāju saraksti, meklēšana", async () => {
     const admin = await import("@/lib/backoffice/service");
-    const s = await admin.getStats(t0);
+    const s = await admin.getStats(t0, new Date(0));
     expect(s).toMatchObject({ users: 2, paid: 0, refunded: 2, revenueCents: 0 });
     expect(s.reviewed + s.draft).toBe(515);
     const found = await admin.listOrders({ q: "IE-2026-00001" });
@@ -148,7 +148,7 @@ describe.skipIf(!url)("maksājumi (DB)", async () => {
     await expect(billing.grantManualAccess({ email: "nav-epasts", method: "free" })).rejects.toThrow(/e-pasta/);
 
     const admin = await import("@/lib/backoffice/service");
-    const s = await admin.getStats(t0);
+    const s = await admin.getStats(t0, new Date(0));
     expect(s.manual).toBe(1); // tikai Jānis (Skolēnam atsaukts); tiešsaistes ieņēmumos manuālie neskaitās
     expect(s.revenueCents).toBe(0);
   });

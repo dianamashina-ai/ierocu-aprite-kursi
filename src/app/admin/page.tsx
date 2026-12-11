@@ -1,6 +1,6 @@
 import Link from "next/link";
-import { getStats, listOrders } from "@/lib/backoffice/service";
-import { formatDateTime, formatEuro } from "@/lib/format";
+import { getStats, listOrders, STATS_FROM } from "@/lib/backoffice/service";
+import { formatDate, formatDateTime, formatEuro } from "@/lib/format";
 import { OrderStatusBadge } from "@/components/admin/status-badge";
 import { activeProviderName } from "@/lib/billing/service";
 
@@ -26,6 +26,7 @@ export default async function AdminHome() {
   return (
     <>
       <h1 className="text-3xl font-semibold tracking-tight">Pārskats</h1>
+      <p className="mt-1 text-sm text-muted">Pasūtījumi un lietotāji — kopš vietnes palaišanas {formatDate(STATS_FROM)}</p>
       {provider === "dev" && (
         <p className="mt-4 rounded-xl bg-warn-soft px-4 py-3 text-sm text-warn">
           Ieslēgti <strong>testa maksājumi</strong> — īstu maksājumu vēl nav. Pirms palaišanas jāpieslēdz Stripe vai Montonio.

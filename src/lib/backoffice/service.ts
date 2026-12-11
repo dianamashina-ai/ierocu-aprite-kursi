@@ -1,6 +1,6 @@
 import "server-only";
 import { COURSE_ACCESS_CODES, LESSON_CODES, type ProductCode } from "@/config/pricing";
-import { and, asc, count, desc, eq, gte, ilike, inArray, ne, or, sql, sum } from "drizzle-orm";
+import { and, asc, count, desc, eq, gte, ilike, inArray, ne, or, sql } from "drizzle-orm";
 import { db, schema } from "@/db";
 import { activeSessions, deviceCounts, recentLogins, SHARING_DEVICE_THRESHOLD } from "@/lib/auth/devices";
 
@@ -9,16 +9,21 @@ const { orders, user, questions, questionOptions, topics, answers } = schema;
 export type OrderStatus = (typeof schema.orderStatus.enumValues)[number];
 export type ExplanationStatus = (typeof schema.explanationStatus.enumValues)[number];
 
-/** Pārskata skaitļi administratora sākumlapai. */
-export async function getStats(now = new Date()) {
+/** Vietnes palaišana (25.11.2026. 00:00 Rīgas laikā) — no šī brīža skaita pārskata statistiku; agrākie ir testa dati. */
+export const STATS_FROM = new Date("2026-11-24T22:00:00Z");
+
+/** Pārskata skaitļi administratora sākumlapai (pasūtījumi un lietotāji — kopš STATS_FROM). */
+export async function getStats(now = new Date(), from = STATS_FROM) {
   const weekAgo = new Date(now.getTime() - 7 * 24 * 3600 * 1000);
+  const since = gte(orders.createdAt, from);
   const [[users], [newUsers], byStatus, [revenue], byExplanation, [manual]] = await Promise.all([
-    db.select({ n: count() }).from(user),
-    db.select({ n: count() }).from(user).where(gte(user.createdAt, weekAgo)),
-    db.select({ status: orders.status, n: count() }).from(orders).where(ne(orders.provider, "manual")).groupBy(orders.status),
-    db.select({ cents: sum(orders.amountCents) }).from(orders).where(and(eq(orders.status, "paid"), ne(orders.provider, "manual"))),
+    db.select({ n: count() }).from(user).where(gte(user.createdAt, from)),
+    db.select({ n: count() }).from(user).where(gte(user.createdAt, weekAgo > from ? weekAgo : from)),
+    db.select({ status: orders.status, n: count() }).from(orders).where(and(ne(orders.provider, "manual"), since)).groupBy(orders.status),
+    // ieņēmumi bez daļējām atmaksām (piem., atmaksāta komplekta nodarbība)
+    db.select({ cents: sql<string>`sum(${orders.amountCents} - ${orders.refundedCents})` }).from(orders).where(and(eq(orders.status, "paid"), ne(orders.provider, "manual"), since)),
     db.select({ status: questions.explanationStatus, n: count() }).from(questions).groupBy(questions.explanationStatus),
-    db.select({ n: count() }).from(orders).where(and(eq(orders.status, "paid"), eq(orders.provider, "manual"))),
+    db.select({ n: count() }).from(orders).where(and(eq(orders.status, "paid"), eq(orders.provider, "manual"), since)),
   ]);
   const st = Object.fromEntries(byStatus.map((r) => [r.status, Number(r.n)])) as Partial<Record<OrderStatus, number>>;
   const ex = Object.fromEntries(byExplanation.map((r) => [r.status, Number(r.n)])) as Partial<Record<ExplanationStatus, number>>;
