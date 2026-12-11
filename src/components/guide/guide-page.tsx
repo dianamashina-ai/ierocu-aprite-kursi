@@ -1,5 +1,9 @@
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
+import { getCurrentUser } from "@/lib/auth/session";
+import { hasFullAccess } from "@/lib/billing/access";
+import { COURSE_PRODUCT } from "@/config/pricing";
+import { formatEuro } from "@/lib/format";
 
 /** Informatīva lapa meklētājiem un skolēniem: virsraksts, ievads, sadaļas un aicinājums sākt. */
 export function GuidePage({ eyebrow, title, lead, children }: { eyebrow: string; title: string; lead: string; children: React.ReactNode }) {
@@ -35,18 +39,38 @@ export function Src({ children }: { children: React.ReactNode }) {
   return <span className="text-muted"> ({children})</span>;
 }
 
-/** Aicinājums: sākt bez maksas + otra darbība. */
-export function GuideCta({ title, text, secondary }: { title: string; text: string; secondary: { href: string; label: string } }) {
+/**
+ * Aicinājums lapas beigās, atkarībā no lietotāja: viesim — sākt bez maksas; pieslēgtam bez kursa —
+ * turpināt 1. moduli vai iegādāties; ar pilnu piekļuvi — turpināt mācības un izmēģinājuma eksāmens.
+ */
+export async function GuideCta({ title, text, secondary }: { title: string; text: string; secondary: { href: string; label: string } }) {
+  const user = await getCurrentUser();
+  const full = user ? await hasFullAccess(user.id) : false;
+  const view = !user
+    ? { title, text, primary: { href: "/registreties", label: "Sākt bez maksas" }, secondary }
+    : full
+      ? {
+          title: "Turpini mācības",
+          text: "Tev ir pilna piekļuve: visas tēmas, 515 jautājumi ar skaidrojumiem un izmēģinājuma eksāmens.",
+          primary: { href: "/", label: "Turpināt mācības" },
+          secondary: { href: "/eksamens", label: "Izmēģinājuma eksāmens" },
+        }
+      : {
+          title: "Turpini gatavoties",
+          text: `1. modulis tev jau ir pieejams. Pilnajā kursā — visi 9 moduļi un izmēģinājuma eksāmens, vienreizējs maksājums ${formatEuro(COURSE_PRODUCT.amountCents)}.`,
+          primary: { href: "/", label: "Turpināt mācības" },
+          secondary: { href: "/iegadaties", label: "Iegādāties pilnu kursu" },
+        };
   return (
     <section className="mt-8 rounded-2xl bg-ink p-6 text-white sm:p-8">
-      <h2 className="text-2xl font-semibold tracking-tight">{title}</h2>
-      <p className="mt-2 text-white/75">{text}</p>
+      <h2 className="text-2xl font-semibold tracking-tight">{view.title}</h2>
+      <p className="mt-2 text-white/75">{view.text}</p>
       <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3">
-        <Link href="/registreties" className="inline-flex min-h-12 items-center gap-2 rounded-xl bg-white px-5 font-semibold text-ink transition-colors hover:bg-white/90">
-          Sākt bez maksas <ArrowUpRight aria-hidden="true" className="size-4" />
+        <Link href={view.primary.href} className="inline-flex min-h-12 items-center gap-2 rounded-xl bg-white px-5 font-semibold text-ink transition-colors hover:bg-white/90">
+          {view.primary.label} <ArrowUpRight aria-hidden="true" className="size-4" />
         </Link>
-        <Link href={secondary.href} className="inline-flex min-h-11 items-center font-semibold text-white/90 hover:text-white hover:underline">
-          {secondary.label}
+        <Link href={view.secondary.href} className="inline-flex min-h-11 items-center font-semibold text-white/90 hover:text-white hover:underline">
+          {view.secondary.label}
         </Link>
       </div>
     </section>
